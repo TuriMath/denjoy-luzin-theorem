@@ -1,0 +1,14 @@
+{
+  "slug": "DenjoyLuzin",
+  "issue": "TuriMath/denjoy-luzin-theorem#1",
+  "tier": 3,
+  "source": "Denjoy 1912; Luzin 1912; Zygmund, Trigonometric Series I, Ch. VI Thm 1.1",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Real.tendsto_integral_exp_smul_cocompact", "MeasureTheory.setIntegral_mono_on", "MeasureTheory.integral_finsetSum", "MeasureTheory.measure_iUnion_null", "summable_of_sum_range_le", "summable_nat_add_iff", "Summable.sum_le_tsum"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proof avoids Cantor-Lebesgue: E is covered by countably many closed sets F_m where partial sums of |terms| are <= m and |x| <= m; one has positive finite measure mu. Riemann-Lebesgue gives int_F cos(2nx), int_F sin(2nx) -> 0, so int_F (a cos nx + b sin nx)^2 >= r^2 mu/8 with r=|a|+|b| for large n, hence int_F |term_n| >= r mu/8. Summing finitely many and bounding by m*mu gives bounded partial sums of r_n. Absolute convergence everywhere follows from |term_n| <= r_n. First try; main difficulty was the algebra of the key estimate."
+}
