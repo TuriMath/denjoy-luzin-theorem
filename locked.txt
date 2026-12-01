@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+dd57a078e57a9c0c5eec839978e5637c20062fb7821583b11ec629d4aa4116ba  Theorems/DenjoyLuzin/A.lean
+edf1ebfc956cc4e1e1aaf96aacdb05fea22d498756955330c71c4e295f761ea4  Theorems/DenjoyLuzin/B.lean
+0fecb54a0efdcb1d75ae51c2c5e9a18263ae5bc96ecb2693ad0e7071924e6166  Theorems/DenjoyLuzin/Equiv.lean
